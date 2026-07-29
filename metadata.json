@@ -1,0 +1,6 @@
+{
+  "name": "Gemini AI Studio",
+  "description": "تطبيق ذكاء اصطناعي تفاعلي متكامل مجاني يشبه Google Gemini مع محادثة ذكية، بحث حي، توليد صور، ومعاينة أكواد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
